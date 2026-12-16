@@ -1,2 +1,6 @@
-https://t.me/proxy?server=85.133.204.9&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=87.107.82.203&port=8443&secret=7v-2-XWNE0k7VNclzcq_AFdwcm90ZWFtLmVtaWFkbWluLnNob3A
+t.me/PrivateVPNs
+t.me/PrivateVPNs
+https://t.me/proxy?server=91.99.200.199&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=188.245.240.40&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.204.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.204.8&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
